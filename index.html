@@ -206,6 +206,13 @@
   .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
   .reveal.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}h1 .l span{animation:none;transform:none}}
+  #about .about-photo,
+#about .about-photo iframe {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
 </style>
 </head>
 <body>
@@ -260,6 +267,7 @@
 
 <header>
   <div class="wrap">
+    <figure class="hero-portrait">
     <div class="hero-top">
       <div style="position:relative">
         <svg class="chrome flower spin" viewBox="0 0 200 200" aria-hidden="true">
@@ -318,9 +326,13 @@
           <a href="https://linkedin.com/in/md-sohel-habib-861609111" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
-      <div class="about-photo reveal">
-        <img src="IMG_3612.PNG" alt="Md Sohel Habib">
-      </div>
+      <div class="about-photo reveal" style="position: relative;">
+  <iframe
+    src="./Sohel-Touch-Portrait.html"
+    title="Interactive ASCII portrait of Md Sohel Habib"
+    style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block;"
+  ></iframe>
+</div>
       <div class="about-bio reveal">
         <div class="name">Md Sohel <em>Habib</em></div>
         <p>MSc Technology Management with Cybersecurity at <b>BPP University London</b> (Sept 2026). I founded and run <b>GradLaunch</b> solo, keep three apps live in production, and spent nearly three years handling sensitive records in a university tech cell.</p>
